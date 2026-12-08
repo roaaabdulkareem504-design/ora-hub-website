@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#082744"/><stop offset="1" stop-color="#041323"/></linearGradient><radialGradient id="r"><stop stop-color="#f2b84b" stop-opacity=".42"/><stop offset="1" stop-color="#f2b84b" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="800" fill="url(#g)"/><circle cx="850" cy="280" r="390" fill="url(#r)"/>
+<g fill="none" stroke="#f2b84b" opacity=".48"><rect x="650" y="145" width="360" height="420" rx="25" stroke-width="4"/><path d="M710 225h240M710 280h180M710 335h220M710 390h160M710 445h205" stroke-width="9" stroke-linecap="round"/><circle cx="860" cy="355" r="255" stroke-width="2" stroke-dasharray="9 15"/></g>
+<text x="85" y="125" fill="#f2b84b" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">FINANCE / STRATEGY</text>
+<text x="85" y="650" fill="#f3f8fc" font-family="Arial,sans-serif" font-size="39" font-weight="700" letter-spacing="1">FINANCIAL PLANNING / SAMPLE 3</text>
+<text x="85" y="705" fill="#a9c5d7" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">ORA HUB / PORTFOLIO</text>
+<text x="1090" y="115" text-anchor="end" fill="#ffffff" opacity=".55" font-family="Arial,sans-serif" font-size="22">003 — 03</text></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#092b4b"/><stop offset="1" stop-color="#041323"/></linearGradient><radialGradient id="r"><stop stop-color="#f1b94d" stop-opacity=".45"/><stop offset="1" stop-color="#f1b94d" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="800" fill="url(#g)"/><circle cx="790" cy="260" r="380" fill="url(#r)"/>
+<g fill="none" stroke="#f1b94d" opacity=".42"><circle cx="850" cy="330" r="238" stroke-width="2"/><circle cx="850" cy="330" r="288" stroke-width="1" stroke-dasharray="8 15"/><path d="M0 530 Q300 330 600 500 T1200 250" stroke-width="3"/><path d="M0 660 L1200 660" opacity=".3"/></g>
+<g fill="#f1b94d"><circle cx="850" cy="330" r="9"/><circle cx="240" cy="540" r="6"/><circle cx="1020" cy="170" r="6"/></g>
+<text x="85" y="125" fill="#f1b94d" font-family="Arial,sans-serif" font-size="24" letter-spacing="7">BRAND / VISUAL</text>
+<text x="85" y="650" fill="#f3f8fc" font-family="Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="2">GRAPHIC DESIGN / SAMPLE 2</text>
+<text x="85" y="705" fill="#a9c5d7" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">ORA HUB  /  PORTFOLIO</text>
+<text x="1090" y="115" text-anchor="end" fill="#ffffff" opacity=".55" font-family="Arial,sans-serif" font-size="22">002 — 02</text>
+</svg>
